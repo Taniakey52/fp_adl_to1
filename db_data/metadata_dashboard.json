@@ -1,0 +1,112 @@
+{
+  "judul": "Kalibrasi Conformal Kondisional Berbobot Survei pada Ensemble TabPFNv2–TabICLv2",
+  "kelas": [
+    "Tanpa rekening",
+    "Rekening pasif",
+    "Pengguna digital aktif"
+  ],
+  "kode_kelas": [
+    "Tanpa",
+    "Pasif",
+    "Digital"
+  ],
+  "fitur": [
+    "female",
+    "usia",
+    "pendidikan",
+    "pendapatan",
+    "kerja",
+    "kota",
+    "internet"
+  ],
+  "nilai_grid": {
+    "female": [
+      0,
+      1
+    ],
+    "usia": [
+      18,
+      22,
+      30,
+      40,
+      50,
+      60,
+      70
+    ],
+    "pendidikan": [
+      1,
+      2,
+      3
+    ],
+    "pendapatan": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "kerja": [
+      0,
+      1
+    ],
+    "kota": [
+      0,
+      1
+    ],
+    "internet": [
+      0,
+      1
+    ]
+  },
+  "kode_fitur": {
+    "female": "1 = perempuan",
+    "pendidikan": "1 dasar, 2 menengah, 3 tinggi",
+    "pendapatan": "kuintil 1 (termiskin) - 5 (terkaya)",
+    "kerja": "1 = bekerja",
+    "kota": "1 = kota, 0 = desa",
+    "internet": "1 = memakai internet"
+  },
+  "negara": [
+    "IDN",
+    "MYS",
+    "PHL",
+    "THA",
+    "VNM",
+    "KHM",
+    "IND",
+    "BGD",
+    "NGA",
+    "KEN",
+    "BRA"
+  ],
+  "alpha": 0.1,
+  "target_cakupan": 0.9,
+  "metode": [
+    "Kondisional berbobot"
+  ],
+  "skema_terpilih": "Cross-conformal 5-fold",
+  "seed_kalkulator": 10,
+  "seeds_final": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "ensemble": {
+    "komponen": [
+      "TabPFNv2",
+      "TabICLv2"
+    ],
+    "bobot_seed_kalkulator": {
+      "TabPFNv2": 0.35,
+      "TabICLv2": 0.65
+    }
+  },
+  "catatan_kalkulator": "Himpunan kalkulator memakai skor APS deterministik (U = 0,5); ambang dari data kalibrasi seed pertama.",
+  "aturan_kategori": {
+    "Prioritas": "{Tanpa rekening}",
+    "Verifikasi": "berisi >= 2 kelas",
+    "Terlayani": "{Rekening pasif} atau {Digital aktif}"
+  }
+}
